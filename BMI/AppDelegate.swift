@@ -1,10 +1,3 @@
-//
-//  AppDelegate.swift
-//  BMI
-//
-//  Created by Muzafarov on 03.03.2026.
-//
-
 import UIKit
 
 @main

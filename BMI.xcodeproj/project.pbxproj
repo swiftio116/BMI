@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9B4DCA572F56D42A0082F970 /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4DCA552F56D42A0082F970 /* ResultViewController.swift */; };
+		9B4DCA582F56D42A0082F970 /* CalculateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4DCA542F56D42A0082F970 /* CalculateViewController.swift */; };
+		9B4DCA5A2F56D4850082F970 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9B4DCA592F56D4850082F970 /* Assets.xcassets */; };
+		9B4DCA5C2F56F9770082F970 /* AdviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4DCA5B2F56F9590082F970 /* AdviceViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9B4DCA2F2F56D2440082F970 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +34,10 @@
 		9B4DCA182F56D2430082F970 /* BMI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BMI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9B4DCA2E2F56D2440082F970 /* BMITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BMITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9B4DCA382F56D2440082F970 /* BMIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BMIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9B4DCA542F56D42A0082F970 /* CalculateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculateViewController.swift; sourceTree = "<group>"; };
+		9B4DCA552F56D42A0082F970 /* ResultViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ResultViewController.swift; path = Controllers/ResultViewController.swift; sourceTree = SOURCE_ROOT; };
+		9B4DCA592F56D4850082F970 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9B4DCA5B2F56F9590082F970 /* AdviceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdviceViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -92,6 +103,8 @@
 				9B4DCA312F56D2440082F970 /* BMITests */,
 				9B4DCA3B2F56D2440082F970 /* BMIUITests */,
 				9B4DCA192F56D2430082F970 /* Products */,
+				9B4DCA562F56D42A0082F970 /* Controllers */,
+				9B4DCA592F56D4850082F970 /* Assets.xcassets */,
 			);
 			sourceTree = "<group>";
 		};
@@ -103,6 +116,16 @@
 				9B4DCA382F56D2440082F970 /* BMIUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9B4DCA562F56D42A0082F970 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				9B4DCA5B2F56F9590082F970 /* AdviceViewController.swift */,
+				9B4DCA542F56D42A0082F970 /* CalculateViewController.swift */,
+				9B4DCA552F56D42A0082F970 /* ResultViewController.swift */,
+			);
+			path = Controllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -225,6 +248,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9B4DCA5A2F56D4850082F970 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +273,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9B4DCA5C2F56F9770082F970 /* AdviceViewController.swift in Sources */,
+				9B4DCA572F56D42A0082F970 /* ResultViewController.swift in Sources */,
+				9B4DCA582F56D42A0082F970 /* CalculateViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
